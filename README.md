@@ -21,4 +21,4 @@ Este projeto consiste na criação da estrutura fundamental de um currículo pro
 2. Adicione uma imagem de ícone com o nome `favicon.ico` na mesma pasta (opcional, para evitar erro de carregamento do ícone).
 3. Dê um duplo clique no arquivo `index.html` ou abra-o utilizando qualquer navegador web modernos (Google Chrome, Firefox, Edge, etc.).
 
-/* Link: https://github.com/GabrFagundes/Single-Page-CV.git */
+/* Link:[ https://github.com/GabrFagundes/Single-Page-CV.git](https://roadmap.sh/projects/single-page-cv) */
